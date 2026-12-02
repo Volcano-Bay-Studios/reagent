@@ -1,0 +1,22 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "reagent:block/chemistry/beaker",
+		"particle": "reagent:block/chemistry/beaker"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [2, 1, 2],
+			"faces": {
+				"north": {"uv": [5, 14, 3, 15], "texture": "#0"},
+				"east": {"uv": [3, 14, 5, 15], "texture": "#0"},
+				"south": {"uv": [5, 14, 3, 15], "texture": "#0"},
+				"west": {"uv": [3, 14, 5, 15], "texture": "#0"},
+				"up": {"uv": [3, 14, 5, 16], "texture": "#0"},
+				"down": {"uv": [5, 14, 3, 16], "texture": "#0"}
+			}
+		}
+	]
+}

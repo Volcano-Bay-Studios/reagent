@@ -1,0 +1,107 @@
+{
+  "parent": "reagent:block/chemistry/test_tube_rack",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -6.93,
+        2.81,
+        -4.34
+      ],
+      "scale": [
+        0.917,
+        0.917,
+        0.917
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        1.33,
+        7.67,
+        4.0
+      ],
+      "scale": [
+        0.667,
+        0.667,
+        0.667
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        -2.0,
+        7.0,
+        -6.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        4.25,
+        0.18,
+        2.6
+      ],
+      "scale": [
+        0.583,
+        0.583,
+        0.583
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        3.3,
+        4.08,
+        1.65
+      ],
+      "scale": [
+        0.583,
+        0.583,
+        0.583
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        -3.3,
+        4.08,
+        -1.65
+      ],
+      "scale": [
+        0.583,
+        0.583,
+        0.583
+      ]
+    }
+  }
+}

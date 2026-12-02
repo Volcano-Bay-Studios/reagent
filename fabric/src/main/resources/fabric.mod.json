@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${description}",
+  "authors": [
+    "${mod_author}"
+  ],
+  "license": "${license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "xyz.volcanobay.reagent.Reagent"
+    ],
+    "client": [
+      "xyz.volcanobay.reagent.ReagentFabricClient"
+    ],
+    "empiric": [
+      "xyz.volcanobay.reagent.ReagentEmpiricPlugin"
+    ],
+    "fabric-gametest": [
+      "xyz.volcanobay.reagent.gametest.ReagentTests"
+    ]
+  },
+  "mixins": [
+    "reagent.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${fabric_loader_version}",
+    "fabric-api": "*",
+    "empiric": ">=${empiric_version}",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

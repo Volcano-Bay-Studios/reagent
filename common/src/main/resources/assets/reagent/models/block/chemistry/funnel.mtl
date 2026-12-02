@@ -1,0 +1,5 @@
+# Made in Blockbench 5.2.0
+newmtl m_39f9b87a-e9ac-08d1-1b77-2729be695710
+map_Kd reagent:block/chemistry/funnel
+d 0.5
+newmtl none

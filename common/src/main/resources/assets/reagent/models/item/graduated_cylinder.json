@@ -1,0 +1,107 @@
+{
+  "parent": "reagent:block/chemistry/graduated_cylinder",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -8.51,
+        -1.39,
+        -0.08
+      ],
+      "scale": [
+        0.917,
+        0.917,
+        0.917
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        4.33,
+        4.33,
+        4.33
+      ],
+      "scale": [
+        0.667,
+        0.667,
+        0.667
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        -6.5,
+        2.0,
+        -6.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        4.17,
+        -0.86,
+        -1.19
+      ],
+      "scale": [
+        0.583,
+        0.583,
+        0.583
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        5.36,
+        1.17,
+        0.0
+      ],
+      "scale": [
+        0.583,
+        0.583,
+        0.583
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        -5.36,
+        1.17,
+        -0.0
+      ],
+      "scale": [
+        0.583,
+        0.583,
+        0.583
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Placeholder",
+	"render_type": "minecraft:translucent",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "reagent:block/chemistry/test_tube_rack",
+		"particle": "reagent:block/chemistry/test_tube_rack"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 2, 4],
+			"faces": {
+				"north": {"uv": [0, 1.5, 8, 2.5], "texture": "#0"},
+				"east": {"uv": [0, 2.5, 2, 3.5], "texture": "#0"},
+				"south": {"uv": [0, 1.5, 8, 2.5], "texture": "#0"},
+				"west": {"uv": [0, 2.5, 2, 3.5], "texture": "#0"},
+				"up": {"uv": [0, 0, 8, 2], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 1, 0],
+			"to": [16, 9, 4],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 1, 0]},
+			"faces": {
+				"east": {"uv": [4, 2.5, 8, 4.5], "rotation": 270, "texture": "#0"},
+				"west": {"uv": [4, 2.5, 8, 4.5], "rotation": 270, "texture": "#0"},
+				"up": {"uv": [8, 0, 16, 2], "texture": "#0"},
+				"down": {"uv": [0, 4.5, 8, 6.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [16, 1, 0],
+			"to": [0, 9, 4],
+			"rotation": {"angle": 0, "axis": "y", "origin": [16, 1, 0]},
+			"faces": {
+				"east": {"uv": [4, 2.5, 8, 4.5], "rotation": 270, "texture": "#0"},
+				"west": {"uv": [4, 2.5, 8, 4.5], "rotation": 270, "texture": "#0"},
+				"up": {"uv": [8, 0, 16, 2], "texture": "#0"}
+			}
+		}
+	]
+}

@@ -1,0 +1,107 @@
+{
+  "parent": "reagent:block/chemistry/beaker",
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        -17.76,
+        2.44,
+        -2.2
+      ],
+      "scale": [
+        1.833,
+        1.833,
+        1.833
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        8.0,
+        9.67,
+        8.0
+      ],
+      "scale": [
+        1.333,
+        1.333,
+        1.333
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        -12.0,
+        10.0,
+        -12.0
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        10.22,
+        -2.75,
+        0.32
+      ],
+      "scale": [
+        1.167,
+        1.167,
+        1.167
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        9.9,
+        5.83,
+        0.0
+      ],
+      "scale": [
+        1.167,
+        1.167,
+        1.167
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        -9.9,
+        5.83,
+        -0.0
+      ],
+      "scale": [
+        1.167,
+        1.167,
+        1.167
+      ]
+    }
+  }
+}

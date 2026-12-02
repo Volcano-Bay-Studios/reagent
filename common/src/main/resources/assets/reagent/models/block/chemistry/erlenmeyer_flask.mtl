@@ -1,0 +1,5 @@
+# Made in Blockbench 5.2.0
+newmtl m_b9c10758-c495-3b27-abf1-6fcab54287c6
+map_Kd reagent:block/chemistry/erlenmeyer_flask
+d 0.5
+newmtl none

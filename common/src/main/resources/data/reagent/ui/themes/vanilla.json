@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "text": "#FFFFFF",
+    "text_dim": "#AAAAAA",
+    "accent": "#FFFFFF",
+    "panel": "#F0100010",
+    "panel_border": "#505000FF",
+    "tooltip_line": "#A0505000FF"
+  },
+  "sprites": {
+    "panel": {
+      "texture": "reagent:textures/gui/tooltip.png",
+      "u": 0,
+      "v": 0,
+      "width": 16,
+      "height": 16,
+      "texture_width": 16,
+      "texture_height": 16,
+      "border": 3
+    }
+  }
+}
